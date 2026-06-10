@@ -1,20 +1,44 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title>
-      Blank
-    </ion-title>
-  </ion-toolbar>
-</ion-header>
+
 
 <ion-content [fullscreen]="true">
   <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
-    </ion-toolbar>
+    
   </ion-header>
+  <img class="logo-light" src="assets/logo-dark.png">
+  <img class="logo-dark" src="assets/logo-light.png">
+  <h1>Sheltered Forum</h1>
 
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
-  </div>
+  <div class="login-container">
+
+  
+
+  
+
+  <p>Tu comunidad de guías y foros de videojuegos</p>
+
+  <input
+  type="email"
+  [(ngModel)]="email"
+  placeholder="Correo">
+
+  <input
+  type="password"
+  [(ngModel)]="password"
+  placeholder="Contraseña">
+
+  <button (click)="probarLogin()">
+  Iniciar Sesión
+</button>
+
+  <p class="register-text">
+  ¿No tienes cuenta?
+  <span (click)="irARegistro()">
+    Regístrate
+  </span>
+</p>
+
+</div>
+
+  
+  
 </ion-content>

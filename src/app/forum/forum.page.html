@@ -1,0 +1,81 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>Sheltered Forum</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+
+  <div class="forum-container">
+
+    <div class="search-container">
+      <input
+        type="text"
+        placeholder="🔍 Buscar juegos...">
+    </div>
+
+    <h2>Juegos Populares</h2>
+
+    <div class="game-card">
+
+      <img
+        src="assets/zelda.jpg"
+        alt="Zelda">
+
+      <div class="card-content">
+
+        <h3>The Legend of Zelda: Breath of the Wild</h3>
+
+        <p>Aventura</p>
+
+        <div class="card-buttons">
+
+          <button>
+            Guía
+          </button>
+
+          <button>
+            Foro
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="game-card">
+
+      <img
+        src="assets/xbox.jpg"
+        alt="Xbox">
+
+      <div class="card-content">
+
+        <h3>Xbox Series</h3>
+
+        <p>Acción</p>
+
+        <div class="card-buttons">
+
+          <button>
+            Guía
+          </button>
+
+          <button>
+            Foro
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <button routerLink="/profile">
+      Mi Perfil
+    </button>
+
+  </div>
+
+</ion-content>

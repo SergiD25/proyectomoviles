@@ -1,0 +1,60 @@
+.register-container{
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+.logo{
+  width: 80px;
+  height: 80px;
+  border-radius: 20px;
+  margin: 40px auto 20px auto;
+}
+
+h1{
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.subtitle{
+  text-align: center;
+  color: gray;
+  margin-bottom: 30px;
+}
+
+label{
+  font-weight: bold;
+  margin-bottom: 8px;
+  margin-top: 10px;
+}
+
+input{
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+button{
+  margin-top: 15px;
+  padding: 15px;
+  border: none;
+  border-radius: 12px;
+  background: #00082c;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-link{
+  text-align: center;
+  margin-top: 20px;
+}
+
+.login-link span{
+  font-weight: bold;
+  cursor: pointer;
+}

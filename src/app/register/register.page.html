@@ -1,0 +1,56 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>Crear Cuenta</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+
+  <div class="register-container">
+
+    <img src="assets/logo-dark.png" class="logo">
+
+    <h1>Crear Cuenta</h1>
+
+    <p class="subtitle">
+      Únete a la comunidad de Sheltered Forum
+    </p>
+
+    <label>Nombre de Usuario</label>
+    <input
+      type="text"
+      placeholder="jugador123"
+      [(ngModel)]="username">
+
+    <label>Email</label>
+    <input
+      type="email"
+      [(ngModel)]="email"
+      placeholder="tu@email.com">
+
+    <label>Contraseña</label>
+    <input
+      type="password"
+      [(ngModel)]="password"
+      placeholder="••••••••">
+
+    <label>Confirmar Contraseña</label>
+    <input
+      type="password"
+      [(ngModel)]="confirmPassword"
+      placeholder="••••••••">
+
+    <button (click)="registrar()">
+      Registrarse
+    </button>
+
+    <p class="login-link">
+  ¿Ya tienes cuenta?
+  <span (click)="volverLogin()">
+  Inicia sesión
+</span>
+</p>
+
+  </div>
+
+</ion-content>
